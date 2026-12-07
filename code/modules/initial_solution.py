@@ -498,6 +498,7 @@ class InitialSolution():
                 unplaced = self.ejection_pass(unplaced, feasible_sets)
             if unplaced:
                 logger.error(f"Initial-construction failure: could not place customers {unplaced}")
+                raise RuntimeError(f"Initial-construction failure: could not place customers {unplaced}")
 
         self.assigned_postions = {
             station: [c for assigned in self.robo_customer_assignment[station].values() for c in assigned]
