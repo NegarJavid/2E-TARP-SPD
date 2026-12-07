@@ -1,0 +1,6 @@
+data: 1 # 1 = read the instance from the CSV file
+robo_limit: 6 # ADRs per RDN (3 or 6)
+robot_capacity: 5 # K_r, customers per tour
+robot_endurance: 120 # E_r, minutes
+customer_service_time: 3 # S_i, minutes
+rdn_handling_time: 1 # U_r, minutes

@@ -1,0 +1,22 @@
+max_iterations: 32500 # (50+15) x 500
+route_service_provider: ORS-ONLINE
+route_service_provider_api_key: ""
+initial_temperature: 1000 #only used if initial_temperature_factor is removed
+initial_temperature_factor: 0.05 #eta: T0 = eta * t(initial solution)
+temperature_update_method: exponential #exponential |step
+alpha: 0.95
+step_width: 40
+step_height: 60
+restart_policy_limit: 120
+truck_speed: 0.41667 # km/min (25 km/h)
+robot_speed: 0.08333 # km/min (5 km/h)
+adjust_method: continuous #step
+adjust_delta_1: 10
+adjust_delta_2: 5
+adjust_delta_3: 1
+reaction_factor: 0.2 #rho: pi <- (1-rho)pi + rho(segment score / uses)
+segment_length: 100 #weights are updated after every segment of this many iterations
+cooling_interval: 325 #temperature is cooled once every N iterations (= max_iterations / 100)
+random_seed: 88 
+max_no_improvement: 16250 # (50+15) x 250
+routing_policy: flexible #flexible | two_phase | wait
